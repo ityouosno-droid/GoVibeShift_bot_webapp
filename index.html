@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070712">
+  <title>Go Vibe Shift Mini App</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-panel">
+      <div class="scanline"></div>
+      <div class="city" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">ANON NETWORK</p>
+          <h1>Go Vibe Shift</h1>
+        </div>
+        <div class="signal">
+          <span></span>
+          LIVE
+        </div>
+      </header>
+
+      <div class="identity">
+        <div class="avatar" id="avatar">GV</div>
+        <div>
+          <p class="muted">Профиль Mini App</p>
+          <h2 id="userName">Анонимный вайб</h2>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div>
+          <strong>01</strong>
+          <span>поиск</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>чат</span>
+        </div>
+        <div>
+          <strong>VIP</strong>
+          <span>premium</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="action-panel" aria-label="Действия">
+      <button class="primary-action" data-action="search">
+        <span>⚡</span>
+        Найти собеседника
+      </button>
+
+      <div class="action-grid">
+        <button data-action="profile">
+          <span>👤</span>
+          Профиль
+        </button>
+        <button data-action="improve_profile">
+          <span>✏️</span>
+          Улучшить профиль
+        </button>
+        <button data-action="premium">
+          <span>💎</span>
+          Premium
+        </button>
+        <button data-action="bookmarks">
+          <span>⭐</span>
+          Закладки
+        </button>
+        <button data-action="rules">
+          <span>📜</span>
+          Правила
+        </button>
+        <button data-action="support">
+          <span>🆘</span>
+          Поддержка
+        </button>
+      </div>
+    </section>
+
+    <footer class="status-bar">
+      <span id="connectionDot"></span>
+      <p id="statusText">Mini App готов к запуску</p>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
