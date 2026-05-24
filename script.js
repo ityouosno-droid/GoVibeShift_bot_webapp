@@ -6,9 +6,10 @@
   const avatar = document.getElementById("avatar");
 
   function setStatus(text, active) {
+    if (!statusText || !connectionDot) return;
     statusText.textContent = text;
-    connectionDot.style.background = active ? "#a7ff3f" : "#ff2bd6";
-    connectionDot.style.boxShadow = active ? "0 0 14px #a7ff3f" : "0 0 14px #ff2bd6";
+    connectionDot.style.background = active ? "#63ff37" : "#ff35eb";
+    connectionDot.style.boxShadow = active ? "0 0 16px #63ff37" : "0 0 16px #ff35eb";
   }
 
   function initials(name) {
@@ -24,13 +25,13 @@
   if (tg) {
     tg.ready();
     tg.expand();
-    tg.setHeaderColor("#070712");
-    tg.setBackgroundColor("#070712");
+    tg.setHeaderColor("#050611");
+    tg.setBackgroundColor("#050611");
 
     const user = tg.initDataUnsafe && tg.initDataUnsafe.user;
     const name = user ? [user.first_name, user.last_name].filter(Boolean).join(" ") : "";
 
-    if (name) {
+    if (name && userName && avatar) {
       userName.textContent = name;
       avatar.textContent = initials(name);
     }
@@ -49,7 +50,10 @@
         return;
       }
 
-      tg.HapticFeedback && tg.HapticFeedback.impactOccurred("light");
+      if (tg.HapticFeedback) {
+        tg.HapticFeedback.impactOccurred("light");
+      }
+
       tg.sendData(JSON.stringify({ action }));
       setStatus("Команда отправлена в бот", true);
     });
