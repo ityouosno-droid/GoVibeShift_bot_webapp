@@ -3,95 +3,179 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#070712">
+  <meta name="theme-color" content="#050611">
   <title>Go Vibe Shift Mini App</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <main class="app-shell">
-    <section class="hero-panel">
-      <div class="scanline"></div>
-      <div class="city" aria-hidden="true">
-        <span></span><span></span><span></span><span></span><span></span>
-      </div>
-
-      <header class="topbar">
+  <main class="layout">
+    <aside class="brand-side" aria-label="Go Vibe Shift">
+      <div class="brand-lockup">
+        <div class="logo-box">GV</div>
         <div>
-          <p class="eyebrow">ANON NETWORK</p>
-          <h1>Go Vibe Shift</h1>
-        </div>
-        <div class="signal">
-          <span></span>
-          LIVE
-        </div>
-      </header>
-
-      <div class="identity">
-        <div class="avatar" id="avatar">GV</div>
-        <div>
-          <p class="muted">Профиль Mini App</p>
-          <h2 id="userName">Анонимный вайб</h2>
+          <h1>Go Vibe<br>Shift</h1>
+          <p>ANON NETWORK</p>
         </div>
       </div>
 
-      <div class="stats-grid">
+      <p class="tagline">Анонимный вайб.<br>Настоящее общение.</p>
+
+      <section class="feature-list">
+        <article>
+          <span class="icon mask">◉</span>
+          <div>
+            <h2>Полная анонимность</h2>
+            <p>Твоё общение под защитой</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon bolt">ϟ</span>
+          <div>
+            <h2>Быстрый поиск</h2>
+            <p>Найди собеседника за секунды</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon shield">⌂</span>
+          <div>
+            <h2>Без регистрации</h2>
+            <p>Никаких данных, только чат</p>
+          </div>
+        </article>
+        <article>
+          <span class="icon gem">◇</span>
+          <div>
+            <h2>Premium возможности</h2>
+            <p>Больше функций для тебя</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="join-card">
+        <div class="telegram-bubble">➤</div>
         <div>
-          <strong>01</strong>
-          <span>поиск</span>
+          <strong>ПРИСОЕДИНЯЙСЯ</strong>
+          <span>t.me/GoVibeShift_bot/chatapp</span>
         </div>
-        <div>
-          <strong>24/7</strong>
-          <span>чат</span>
+        <div class="qr" aria-label="QR код">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
         </div>
-        <div>
-          <strong>VIP</strong>
-          <span>premium</span>
+      </section>
+
+      <section class="phone-preview" aria-label="Мобильный вид">
+        <div class="phone-top">
+          <span>9:41</span>
+          <span>Go Vibe Shift</span>
+          <span>⚙</span>
         </div>
-      </div>
+        <div class="phone-avatar">GV</div>
+        <h3>Анонимный вайб</h3>
+        <div class="phone-city city-skyline" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <button class="phone-cta" data-action="search">ϟ Найти собеседника</button>
+        <div class="phone-grid">
+          <button data-action="profile">Профиль</button>
+          <button data-action="improve_profile">Улучшить</button>
+          <button data-action="premium">Premium</button>
+          <button data-action="bookmarks">Закладки</button>
+        </div>
+      </section>
+    </aside>
+
+    <section class="app-side">
+      <section class="mini-card">
+        <div class="scanlines" aria-hidden="true"></div>
+        <header class="mini-header">
+          <div>
+            <p>ANON NETWORK</p>
+            <h2>Go Vibe Shift</h2>
+          </div>
+          <div class="live-pill"><span></span>LIVE</div>
+        </header>
+
+        <div class="profile-row">
+          <div class="avatar-main" id="avatar">GV</div>
+          <div>
+            <p>Профиль Mini App</p>
+            <h3 id="userName">Анонимный вайб</h3>
+          </div>
+        </div>
+
+        <div class="city-skyline hero-city" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+
+        <div class="stats-row">
+          <article><strong>01</strong><span>поиск</span><em>онлайн</em></article>
+          <article><strong>24/7</strong><span>чат</span><em>без перерыва</em></article>
+          <article><strong>VIP</strong><span>premium</span><em>доступ</em></article>
+          <article><strong>∞</strong><span>анонимность</span><em>полная защита</em></article>
+        </div>
+
+        <button class="search-action" data-action="search">
+          <span>ϟ</span>
+          <strong>Найти собеседника</strong>
+          <small>Быстрый поиск по интересам</small>
+          <b>›</b>
+        </button>
+
+        <div class="action-grid">
+          <button data-action="profile"><span>♙</span><strong>Профиль</strong><small>Настройка аккаунта</small></button>
+          <button data-action="improve_profile"><span>☆</span><strong>Улучшить профиль</strong><small>Выделись среди других</small></button>
+          <button data-action="premium"><span>◇</span><strong>Premium</strong><small>Расширенные функции</small></button>
+          <button data-action="bookmarks"><span>▱</span><strong>Закладки</strong><small>Сохрани важные чаты</small></button>
+          <button data-action="rules"><span>▤</span><strong>Правила</strong><small>Читай и будь в курсе</small></button>
+          <button data-action="support"><span>☏</span><strong>Поддержка</strong><small>Мы рядом 24/7</small></button>
+        </div>
+      </section>
+
+      <section class="vibe-panel">
+        <h2>Твой вайб. Твои правила. Твоё пространство.</h2>
+        <div class="benefit-row">
+          <article><span>◉</span><strong>Анонимность</strong><small>Никаких следов</small></article>
+          <article><span>ϟ</span><strong>Скорость</strong><small>Мгновенный поиск</small></article>
+          <article><span>⌂</span><strong>Безопасность</strong><small>Защита данных</small></article>
+          <article><span>◇</span><strong>Premium</strong><small>Больше возможностей</small></article>
+        </div>
+      </section>
+
+      <section class="poster-panel">
+        <div class="hoodie-scene" aria-hidden="true">
+          <div class="portal"></div>
+          <div class="hoodie"></div>
+        </div>
+        <div class="poster-copy">
+          <h2>Присоединяйся<br>к атмосфере вайба</h2>
+          <p>t.me/GoVibeShift_bot/chatapp</p>
+          <div class="qr large" aria-label="QR код">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+        <div class="paper-plane" aria-hidden="true">⌁</div>
+      </section>
+
+      <footer class="status-bar">
+        <span id="connectionDot"></span>
+        <p id="statusText">Mini App готов к запуску</p>
+      </footer>
     </section>
-
-    <section class="action-panel" aria-label="Действия">
-      <button class="primary-action" data-action="search">
-        <span>⚡</span>
-        Найти собеседника
-      </button>
-
-      <div class="action-grid">
-        <button data-action="profile">
-          <span>👤</span>
-          Профиль
-        </button>
-        <button data-action="improve_profile">
-          <span>✏️</span>
-          Улучшить профиль
-        </button>
-        <button data-action="premium">
-          <span>💎</span>
-          Premium
-        </button>
-        <button data-action="bookmarks">
-          <span>⭐</span>
-          Закладки
-        </button>
-        <button data-action="rules">
-          <span>📜</span>
-          Правила
-        </button>
-        <button data-action="support">
-          <span>🆘</span>
-          Поддержка
-        </button>
-      </div>
-    </section>
-
-    <footer class="status-bar">
-      <span id="connectionDot"></span>
-      <p id="statusText">Mini App готов к запуску</p>
-    </footer>
   </main>
 
   <script src="./script.js"></script>
